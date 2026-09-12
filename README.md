@@ -1,50 +1,135 @@
-<h1 align="center">Hi 👋, I'm vishal raj</h1>
-<h1 align="center">A passionate frontend developer from India .</h1>
-<img align="right" alt="coding" width="400" src="https://38.media.tumblr.com/f0f2514e14fcafeef53453070ddbf5eb/tumblr_neo0zp9PWA1shpedgo1_500.gif" />
+# Hi 👋, I'm Vishal Raj
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=vishal1934&label=Profile%20views&color=0e75b6&style=flat" alt="vishal1934" /> </p>
+### B.Tech CSE (IoT) Student | Python | Machine Learning | C/C++
 
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
+🎓 B.Tech – Computer Science & Engineering (IoT)  
+🏫 Government Engineering College, Vaishali  
+📊 CGPA: 7.50/10  
+📅 Expected Graduation: 2027
 
-- 🔭 I’m currently working on **c** **,** **C++** **,** **JAVA**
-- Would love to connect!
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://instagram.com/official_vishal_1934" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="official_vishal_1934" height="30" width="40" /></a>
-</p>
+## 👨‍💻 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> 
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer">
-            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="html" width="40" height="40" />
-        </a> 
-    <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer">
-            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS" width="40" height="40" />
-        </a>
-          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-            <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-        </a>
-</p>
+I'm a B.Tech Computer Science & Engineering (IoT) student
+interested in Python, Machine Learning and Software Development.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=vishal1934&show_icons=true&locale=en&layout=compact" alt="vishal1934" /></p>
+I'm currently focused on improving my programming skills,
+building practical projects, and preparing for technical
+internships and software development opportunities.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=vishal1934&" alt="vishal1934" /></p>
+- 🐍 Learning Python
+- 🤖 Exploring Machine Learning
+- 💻 Building practical projects
+- 🌐 Learning Web Development
+- 📚 Improving Data Structures & Algorithms
+- 🚀 Interested in AI/ML and Software Development
 
-### Hi there 👋
-<h1> Author -- vishal raj </h4>
+---
 
-<!--
-**vishal1934/vishal1934** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Technical Skills
 
-Here are some ideas to get you started:
+### Programming Languages
+- Python
+- C
+- C++
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Web Technologies
+- HTML
+- CSS
+
+### Machine Learning
+- Machine Learning Fundamentals
+
+### Tools
+- Git
+- GitHub
+- VS Code
+
+---
+
+## 🚀 Projects
+
+### 💰 Personal Expense Tracker
+**Python**
+
+A Python-based application for recording and managing
+daily expenses.
+
+**Concepts used:**
+- Lists
+- Loops
+- Functions
+- User Input
+- Basic Data Handling
+
+---
+
+### 🕐 Digital Clock
+**Python | Tkinter**
+
+A desktop digital clock developed using Python Tkinter
+with real-time date and time display.
+
+**Concepts used:**
+- Python GUI
+- Tkinter
+- Time Module
+
+---
+
+### 🛒 Amazon-Style E-Commerce Website
+**HTML | CSS**
+
+A front-end e-commerce website inspired by the layout
+and design of modern online shopping websites.
+
+**Concepts used:**
+- HTML
+- CSS
+- Web Page Layout
+- Navigation
+- Product Sections
+
+---
+
+### 🧮 Calculator
+**C**
+
+A basic calculator developed using C programming.
+
+**Features:**
+- Addition
+- Subtraction
+- Multiplication
+- Division
+
+---
+
+## 🎯 Currently Learning
+
+- Python Programming
+- Machine Learning
+- Data Structures & Algorithms
+- SQL
+- Git & GitHub
+- Problem Solving
+
+---
+
+## 📌 Future Projects
+
+- 🤖 Student Performance Prediction using Machine Learning
+- 💾 Expense Tracker with SQLite
+- 📊 Data Analysis Projects using Python
+- 🧠 Beginner AI/ML Projects
+
+---
+
+## 📫 Connect With Me
+
+📧 Email: **vr705812@gmail.com**
+
+---
+
+⭐ Thanks for visiting my profile!
