@@ -37,8 +37,7 @@ I am passionate about technology, programming, and building practical projects. 
 ## 🚀 Projects
 
 ### 💰 Personal Expense Tracker
-[View Project on GitHub](https://github.com/vishal1934/personal-expense-tracker)
-**Python**
+[View Project on GitHub](https://github.com/vishal1934/personal-expense-tracker-)**Python**
 
 A Python-based application for recording and managing
 daily expenses.
