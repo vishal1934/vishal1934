@@ -1,6 +1,5 @@
 # Hi 👋, I'm Vishal Raj
-
-### B.Tech CSE (IoT) Student | Python | Machine Learning | C/C++
+### B.Tech CSE (IoT) Student | Python Developer | DSA | Web Development | Power BI | SQL | AI/ML | C/C++
 
 🎓 B.Tech – Computer Science & Engineering (IoT)  
 🏫 Government Engineering College, Vaishali  
@@ -10,41 +9,28 @@
 ---
 
 ## 👨‍💻 About Me
+I'm Vishal Raj, a B.Tech Computer Science & Engineering (IoT) student at Government Engineering College, Vaishali.
 
-I'm a B.Tech Computer Science & Engineering (IoT) student
-interested in Python, Machine Learning and Software Development.
+I am passionate about technology, programming, and building practical projects. I enjoy learning new technologies and improving my problem-solving skills.
 
-I'm currently focused on improving my programming skills,
-building practical projects, and preparing for technical
-internships and software development opportunities.
-
-- 🐍 Learning Python
-- 🤖 Exploring Machine Learning
-- 💻 Building practical projects
-- 🌐 Learning Web Development
-- 📚 Improving Data Structures & Algorithms
-- 🚀 Interested in AI/ML and Software Development
+🎓 B.Tech CSE (IoT) | CGPA: 7.50/10
+🐍 Python & C/C++ Programming
+🌐 Web Development
+📊 Power BI & SQL
+🤖 Artificial Intelligence & Machine Learning
+🧠 Data Structures & Algorithms
+💡 Interested in Software Development and Data Analytics
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
-- Python
-- C
-- C++
-
-### Web Technologies
-- HTML
-- CSS
-
-### Machine Learning
-- Machine Learning Fundamentals
-
-### Tools
-- Git
-- GitHub
-- VS Code
+- **Programming Languages:** Python, C, C++
+- **Core CS:** DSA, OOP, DBMS
+- **Web Development:** HTML, CSS, JavaScript
+- **Data Analytics:** Power BI, SQL 
+- **AI/ML:** Artificial Intelligence, Machine Learning
+- **Tools:** Git, GitHub, VS Code
 
 ---
 
